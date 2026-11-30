@@ -15,6 +15,7 @@
     "backup": "node scripts/backup.mjs"
   },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "motion": "^14.14.0"
   },
   "devDependencies": {

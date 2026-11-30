@@ -1,0 +1,37 @@
+import { createClient } from '@libsql/client';
+import { readFileSync } from 'node:fs';
+
+export async function openRemoteDatabase() {
+  const url = process.env.TURSO_DATABASE_URL;
+  const authToken = process.env.TURSO_AUTH_TOKEN;
+  if (!url || !authToken) throw new Error('Set TURSO_DATABASE_URL and TURSO_AUTH_TOKEN.');
+  const client = createClient({ url, authToken });
+  try {
+    await client.execute('CREATE TABLE IF NOT EXISTS schema_migrations (name TEXT PRIMARY KEY)');
+    const migrations = JSON.parse(readFileSync(new URL('../drizzle/meta/_journal.json', import.meta.url), 'utf8')).entries;
+    for (const { tag } of migrations) {
+      const applied = await client.execute({ sql: 'SELECT name FROM schema_migrations WHERE name=?', args: [tag] });
+      if (applied.rows.length) continue;
+      const commands = readFileSync(new URL(`../drizzle/${tag}.sql`, import.meta.url), 'utf8')
+        .split('--> statement-breakpoint').map(sql => sql.trim()).filter(Boolean);
+      const transaction = await client.transaction('write');
+      try {
+        for (const sql of commands) await transaction.execute(sql);
+        await transaction.execute({ sql: 'INSERT INTO schema_migrations VALUES (?)', args: [tag] });
+        await transaction.commit();
+      } catch (error) { await transaction.rollback(); throw error; }
+    }
+    return {
+      prepare(sql) {
+        let args = [];
+        return {
+          bind(...values) { args = values.map(value => value === undefined ? null : value); return this; },
+          async first() { const result = await client.execute({ sql, args }); return result.rows[0] || null; },
+          async all() { const result = await client.execute({ sql, args }); return { results: result.rows }; },
+          async run() { const result = await client.execute({ sql, args }); return { meta: { changes: result.rowsAffected } }; }
+        };
+      },
+      close: () => client.close()
+    };
+  } catch (error) { client.close(); throw error; }
+}

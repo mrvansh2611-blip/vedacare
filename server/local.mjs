@@ -4,6 +4,7 @@ import { resolve, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Readable } from 'node:stream';
 import { openDatabase } from './database.mjs';
+import { openRemoteDatabase } from './remote-database.mjs';
 import { api, securityHeaders } from './api.mjs';
 const root = resolve(fileURLToPath(new URL('../public', import.meta.url)));
 const vendorDir = resolve(fileURLToPath(new URL('../data/vendor', import.meta.url)));
@@ -24,7 +25,7 @@ async function prepareMotionBundle() {
   })().catch(error => { ensureMotionBundle = undefined; throw error; });
   return ensureMotionBundle;
 }
-const db = openDatabase();
+const db = process.env.TURSO_DATABASE_URL ? await openRemoteDatabase() : openDatabase();
 const port = Number(process.env.PORT || 8124), host = process.env.HOST || '127.0.0.1';
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
 const server = createServer(async (req, res) => {

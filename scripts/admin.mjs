@@ -1,6 +1,7 @@
 import { createInterface } from 'node:readline/promises';
 import { emitKeypressEvents } from 'node:readline';
 import { openDatabase } from '../server/database.mjs';
+import { openRemoteDatabase } from '../server/remote-database.mjs';
 import { hashPassword } from '../server/auth.mjs';
 const rl = createInterface({ input: process.stdin, output: process.stdout });
 const email = (await rl.question('Admin email: ')).trim().toLowerCase();
@@ -27,7 +28,7 @@ async function secret(prompt) {
 const password = await secret('Password (12+ characters; hidden): ');
 if (password.length < 12 || password.length > 256) throw new Error('Use a password between 12 and 256 characters.');
 if (await secret('Confirm password: ') !== password) throw new Error('Passwords do not match.');
-const db = openDatabase();
+const db = process.env.TURSO_DATABASE_URL ? await openRemoteDatabase() : openDatabase();
 await db.prepare('INSERT INTO admins(email,password_hash) VALUES (?,?) ON CONFLICT(email) DO UPDATE SET password_hash=excluded.password_hash').bind(email, await hashPassword(password)).run();
 await db.prepare('DELETE FROM sessions WHERE email=?').bind(email).run();
 db.close();

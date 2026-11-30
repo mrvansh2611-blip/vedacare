@@ -47,17 +47,17 @@ Categories are editable. Slugs are unique per content type; changing one changes
 
 The previous `.github/workflows/pages.yml` uploaded a static demo. GitHub Pages cannot run this database/API backend. The workflow now checks the new application rather than deploying the old demo.
 
-**Render + GitHub:** `render.yaml` is ready for a Node web service with a persistent disk at `/var/data`. The current Git remote is `https://github.com/mrvansh2611-blip/vedacare.git`. These changes have not been committed, pushed or deployed by this task.
+**Free Render + Turso:** `render.yaml` configures a free Node web service. Articles, admin accounts, uploaded images and readership counts live in Turso's remote SQLite database and survive Render restarts. Create a free Turso database and a database auth token, then supply `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` as private Render environment variables. Never commit the token.
 
 1. Review and commit the application files, then push your chosen branch to GitHub. Do not commit `.env`, `data/`, backups or credentials.
-2. In Render, create a Blueprint from the repository using `render.yaml`, or create a Node Web Service with build `npm ci --include=dev && npm run build` and start `npm start`. The Blueprint specifies a paid Starter instance and a 1 GB disk; review Render's displayed price before creating it.
-3. Use Node 24, `HOST=0.0.0.0`, `DATABASE_PATH=/var/data/medqora.sqlite`, and health path `/api/health`. Render supplies `PORT` and `RENDER_EXTERNAL_URL`; for a custom domain, set `PUBLIC_URL` to its exact HTTPS origin.
-4. After deployment, open the Render Shell and run `npm run admin` to create the owner's and brother's accounts against the production database. Enter passwords privately in that interactive shell.
+2. In Render, create a Blueprint from the repository using `render.yaml`. Enter the Turso URL and token when prompted. A free service may sleep after 15 minutes without visits and can take about a minute to wake up.
+3. Use Node 24, `HOST=0.0.0.0`, and health path `/api/health`. Render supplies `PORT` and `RENDER_EXTERNAL_URL`; for a custom domain, set `PUBLIC_URL` to its exact HTTPS origin.
+4. Free Render services have no interactive Shell. On your own computer, set the Turso URL and token temporarily in PowerShell, then run `npm.cmd run admin` to create the owner's and brother's accounts in the remote database. Enter passwords privately in that interactive terminal. Clear the environment variables afterward.
 5. Visit the HTTPS site and `/login`; upload and publish a real article, then check search. Set up regular full database backups. Keep one service instance for this SQLite database.
 
-Only the mounted disk survives deploys and restarts. Local database changes are not pushed through GitHub. The hosted database starts with the seed library; use content export/import or a planned full database restore for additional local content. Uploaded media needs a full backup transfer or re-upload, since JSON export contains URLs only.
+Local database changes are not pushed through GitHub. Turso starts with the seed library; use content export/import for additional local content. Uploaded media needs a separate transfer or re-upload, since JSON export contains URLs only. Keep private backups. Turso's current free tier has usage and storage limits; check its pricing page before a large image library.
 
-References: https://render.com/docs/disks and https://render.com/docs/deploy-node-express-app
+References: https://render.com/docs/free and https://turso.tech/pricing
 
 **Other Node hosting:** run `node server/local.mjs` on a Node 24 host with a persistent disk, configure `HOST=0.0.0.0`, `PORT`, `DATABASE_PATH`, and `PUBLIC_URL=https://your-domain`. Put it behind HTTPS. Run the admin command against the same database. Keep one Node instance per SQLite file. Never use an ephemeral filesystem for production content.
 
