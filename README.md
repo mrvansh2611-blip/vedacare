@@ -47,7 +47,7 @@ Categories are editable. Slugs are unique per content type; changing one changes
 
 The previous `.github/workflows/pages.yml` uploaded a static demo. GitHub Pages cannot run this database/API backend. The workflow now checks the new application rather than deploying the old demo.
 
-**Free Render + Turso:** `render.yaml` configures a free Node web service. Articles, admin accounts, uploaded images and readership counts live in Turso's remote SQLite database and survive Render restarts. Create a free Turso database and a database auth token, then supply `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` as private Render environment variables. Never commit the token.
+**Free Render + Turso:** `render.yaml` configures a free Node web service. Articles, admin accounts, uploaded images and readership counts live in Turso's remote database and survive Render restarts. Create a free Turso database and a database auth token, then supply its `turso://` URL as `TURSO_DATABASE_URL` and the token as `TURSO_AUTH_TOKEN` in Render. Never commit the token. The server uses Turso's current serverless client; an older `libsql://` scheme is converted to `turso://` for the same host.
 
 1. Review and commit the application files, then push your chosen branch to GitHub. Do not commit `.env`, `data/`, backups or credentials.
 2. In Render, create a Blueprint from the repository using `render.yaml`. Enter the Turso URL and token when prompted. A free service may sleep after 15 minutes without visits and can take about a minute to wake up.

@@ -1,11 +1,11 @@
-import { createClient } from '@libsql/client';
+import { createClient } from '@tursodatabase/serverless/compat';
 import { readFileSync } from 'node:fs';
 
 export async function openRemoteDatabase() {
   const url = process.env.TURSO_DATABASE_URL;
   const authToken = process.env.TURSO_AUTH_TOKEN;
   if (!url || !authToken) throw new Error('Set TURSO_DATABASE_URL and TURSO_AUTH_TOKEN.');
-  const client = createClient({ url, authToken });
+  const client = createClient({ url: url.replace(/^libsql:\/\//, 'turso://'), authToken });
   try {
     await client.execute('CREATE TABLE IF NOT EXISTS schema_migrations (name TEXT PRIMARY KEY)');
     const migrations = JSON.parse(readFileSync(new URL('../drizzle/meta/_journal.json', import.meta.url), 'utf8')).entries;
