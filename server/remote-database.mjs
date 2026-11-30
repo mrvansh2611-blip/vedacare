@@ -5,7 +5,8 @@ export async function openRemoteDatabase(migrationsOverride) {
   const url = process.env.TURSO_DATABASE_URL;
   const authToken = process.env.TURSO_AUTH_TOKEN;
   if (!url || !authToken) throw new Error('Set TURSO_DATABASE_URL and TURSO_AUTH_TOKEN.');
-  const client = createClient({ url: url.replace(/^libsql:\/\//, 'turso://'), authToken });
+  // The serverless client accepts the libsql:// URL copied from Turso.
+  const client = createClient({ url, authToken });
   try {
     await client.execute('CREATE TABLE IF NOT EXISTS schema_migrations (name TEXT PRIMARY KEY)');
     const migrations = migrationsOverride || JSON.parse(readFileSync(new URL('../drizzle/meta/_journal.json', import.meta.url), 'utf8')).entries.map(({ tag }) => ({
