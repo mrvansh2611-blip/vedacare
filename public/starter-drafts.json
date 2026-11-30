@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "type": "blogs",
+      "slug": "common-cold-symptoms-and-self-care",
+      "status": "draft",
+      "title": "Common Cold: Symptoms, Self-Care and When to Get Help",
+      "category": "Respiratory Health",
+      "author": "MedQora Health Library",
+      "summary": "Learn the usual signs of a common cold, simple ways to feel more comfortable, and the symptoms that need medical attention.",
+      "body": "## What is a common cold?\nA common cold is a viral infection of the upper respiratory tract. Symptoms often build over a couple of days and most people begin to feel better within one to two weeks. Flu and COVID-19 can resemble a cold, so consider testing and prompt advice if you are at higher risk of severe illness.\n## Typical symptoms\nA blocked or runny nose, sneezing, sore throat, cough, hoarse voice and tiredness are common. Some people also have a mild fever, aches or pressure around the face and ears. Symptoms alone cannot always tell you which respiratory virus is responsible.\n## What may help at home\nRest and drink enough fluids. Saline nasal drops or spray and a clean humidifier may ease congestion. Honey may soothe a cough in adults and children aged at least one year; never give honey to a baby under one. A pharmacist can advise on suitable symptom medicines, especially for children, pregnancy or when you take other medicines. Check labels to avoid taking the same ingredient twice. Antibiotics do not treat a cold virus.\n## When to get medical help\nSeek medical care for trouble breathing, dehydration, fever lasting more than four days, symptoms lasting more than ten days without improvement, or symptoms that improve then return or worsen. Contact a clinician promptly if a chronic condition worsens or you are at higher risk from flu or COVID-19. Get urgent help for severe or concerning symptoms.\n## Reduce spread\nWash your hands often, cover coughs and sneezes with a tissue, and avoid close contact with others while unwell. This article is general health education and cannot diagnose an illness or replace advice for your situation.",
+      "cover": "/assets/blog-tea.webp",
+      "coverAlt": "Warm tea with ginger and herbs on a table",
+      "tags": [
+        "Common cold",
+        "Cough",
+        "Sore throat",
+        "Self-care"
+      ],
+      "symptoms": "Runny nose, Sneezing, Sore throat, Cough",
+      "overview": "",
+      "causes": "",
+      "diagnosis": "",
+      "medical": "",
+      "prevention": "",
+      "precautions": "",
+      "traditional": "",
+      "herbal": "",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "CDC - Manage Common Cold",
+          "https://www.cdc.gov/common-cold/treatment/"
+        ],
+        [
+          "NHS - Common cold",
+          "https://www.nhs.uk/conditions/common-cold/"
+        ]
+      ]
+    },
+    {
+      "type": "blogs",
+      "slug": "herbs-and-seasonal-immunity",
+      "status": "draft",
+      "title": "Ayurvedic Herbs & Seasonal Immunity",
+      "category": "Herbal Remedies",
+      "author": "MedQora Health Library",
+      "summary": "A closer look at tulsi, ginger and the place of everyday herbs in a seasonal wellness routine.",
+      "body": "## A tradition in the kitchen\nA cup of ginger tea or a few fresh tulsi leaves can mark the change of a season in many Indian households. In Ayurveda, cooking with herbs is part of a wider routine that also includes meals, rest and movement.\n## What does “immunity” mean here?\nAn enjoyable food tradition and a proven treatment answer different questions. Clinical research on many Ayurvedic preparations is limited. Evidence does not establish that tulsi tea prevents seasonal infections.\n## Food and supplements\nA small amount of a herb in a recipe differs from a concentrated extract. Before adding a supplement, bring its ingredient list to your clinician or pharmacist, especially if you use prescribed medicines or are pregnant.\n## A practical starting point\nChoose a familiar, tolerated ingredient and enjoy it as part of a regular meal. Keep track of symptoms that persist or recur and discuss them at your next consultation.",
+      "cover": "/assets/blog-herbs.webp",
+      "coverAlt": "Fresh herbs and an amber bottle on a table",
+      "tags": [
+        "Tulsi",
+        "Ginger",
+        "Diet & Immunity",
+        "Ayurveda"
+      ],
+      "symptoms": "",
+      "overview": "",
+      "causes": "",
+      "diagnosis": "",
+      "medical": "",
+      "prevention": "",
+      "precautions": "",
+      "traditional": "",
+      "herbal": "",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NCCIH · Ayurvedic medicine",
+          "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+        ]
+      ]
+    },
+    {
+      "type": "blogs",
+      "slug": "understanding-antibiotic-resistance",
+      "status": "draft",
+      "title": "Understanding Antibiotic Resistance",
+      "category": "Pharma & Medicine Updates",
+      "author": "MedQora Health Library",
+      "summary": "When antibiotics help, how resistance develops, and what safe use looks like in daily life.",
+      "body": "## When antibiotics help\nAntibiotics treat certain bacterial infections. Colds and flu are caused by viruses, so taking an antibiotic for them can expose you to side effects without helping you recover.\n## How resistance develops\nBacteria can acquire ways to survive medicines that previously killed them. These resistant bacteria can spread. The person taking the medicine does not become resistant.\n## Using a prescription safely\nFollow the dose, timing and duration on your own prescription. Ask a pharmacist what to do about a missed dose. Avoid sharing antibiotics or keeping leftover tablets for a future illness.\n## Questions for your appointment\nAsk what your clinician thinks is causing the illness, when improvement is expected, and which symptoms mean you should return. Tell them about previous drug allergies before starting treatment.",
+      "cover": "/assets/blog-medicine.webp",
+      "coverAlt": "Capsules and a medicine bottle on a table",
+      "tags": [
+        "Antibiotics",
+        "Medicine safety",
+        "Pharma"
+      ],
+      "symptoms": "",
+      "overview": "",
+      "causes": "",
+      "diagnosis": "",
+      "medical": "",
+      "prevention": "",
+      "precautions": "",
+      "traditional": "",
+      "herbal": "",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "CDC · Antibiotic use",
+          "https://www.cdc.gov/antibiotic-use/about/index.html"
+        ]
+      ]
+    },
+    {
+      "type": "blogs",
+      "slug": "morning-dinacharya",
+      "status": "draft",
+      "title": "5 Morning Dinacharya Habits for Gut Health",
+      "category": "Ayurvedic Lifestyle",
+      "author": "MedQora Health Library",
+      "summary": "Build a gentler start to your day with five adaptable practices from the Ayurvedic daily routine.",
+      "body": "## A rhythm you can repeat\nDinacharya is the Ayurvedic idea of a daily routine. Use these five habits as prompts for a more comfortable morning. Adapt each to your schedule and any advice from your care team.\n## 1. Start at a familiar time\nChoose a waking time you can keep most days. Leave enough time for breakfast without rushing.\n## 2. Drink something you tolerate\nWater is a simple choice. Pick a comfortable temperature and follow any fluid limits your clinician has advised.\n## 3. Make space for movement\nA gentle walk or a few minutes of comfortable stretching can fit between waking and breakfast. Work within your own activity limits.\n## 4. Sit down for breakfast\nChoose familiar foods, eat at a comfortable pace and notice which meals leave you comfortable. There is no single breakfast that suits everyone.\n## 5. Notice recurring patterns\nKeep a short record of meals and symptoms if discomfort keeps returning. Take it to your appointment so your clinician can explore the pattern with you.",
+      "cover": "/assets/blog-tea.webp",
+      "coverAlt": "Herbal tea with ginger on a table",
+      "tags": [
+        "Morning routine",
+        "Digestion",
+        "Diet & Immunity"
+      ],
+      "symptoms": "",
+      "overview": "",
+      "causes": "",
+      "diagnosis": "",
+      "medical": "",
+      "prevention": "",
+      "precautions": "",
+      "traditional": "",
+      "herbal": "",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NCCIH · Ayurvedic medicine",
+          "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+        ]
+      ]
+    },
+    {
+      "type": "blogs",
+      "slug": "pollen-and-dust-allergies",
+      "status": "draft",
+      "title": "Living Well with Pollen & Dust Allergies",
+      "category": "Allergy Care",
+      "author": "MedQora Health Library",
+      "summary": "Spot the patterns behind a runny nose and itchy eyes, and plan around your most common triggers.",
+      "body": "## Find the pattern\nNote when symptoms begin. A runny nose after gardening may point to pollen. Symptoms around bedding or during cleaning may suggest a different trigger. A diary can help a clinician interpret your experience.\n## Reduce exposure\nOn days when pollen bothers you, try changing clothes after outdoor activity. Regularly cleaning bedding and using a damp cloth for dust may help reduce exposure indoors.\n## Talk about treatment\nA pharmacist or clinician can discuss antihistamines, saline sprays or nasal steroid sprays. Some medicines cause drowsiness. Check before driving and ask about products that suit your age and medical history.\n## When to seek advice\nArrange an assessment if symptoms disrupt sleep, affect your daily activities, or occur with worsening asthma. Bring your list of treatments so your clinician can check how they are being used.",
+      "cover": "/assets/blog-allergy.webp",
+      "coverAlt": "Sunlit meadow grasses during pollen season",
+      "tags": [
+        "Sneezing",
+        "Pollen",
+        "Dust mites",
+        "Allergies"
+      ],
+      "symptoms": "",
+      "overview": "",
+      "causes": "",
+      "diagnosis": "",
+      "medical": "",
+      "prevention": "",
+      "precautions": "",
+      "traditional": "",
+      "herbal": "",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NHS · Allergic rhinitis",
+          "https://www.nhs.uk/conditions/allergic-rhinitis/"
+        ]
+      ]
+    },
+    {
+      "type": "diseases",
+      "slug": "allergic-rhinitis",
+      "status": "draft",
+      "title": "Allergic Rhinitis",
+      "category": "Allergies & Immunity",
+      "author": "MedQora Health Library",
+      "summary": "An allergic response in the nose can cause sneezing, congestion and itchy eyes after contact with pollen, dust mites or animal dander.",
+      "body": "",
+      "cover": "/assets/blog-allergy.webp",
+      "coverAlt": "Sunlit meadow grasses during pollen season",
+      "tags": [],
+      "symptoms": "Sneezing, Runny nose, Itchy eyes, Nasal congestion",
+      "overview": "An allergic response in the nose can cause sneezing, congestion and itchy eyes after contact with pollen, dust mites or animal dander.",
+      "causes": "Airborne allergens trigger inflammation in the nasal lining. A family history of allergy can increase susceptibility. Sinusitis can also cause congestion, but often follows a respiratory infection.",
+      "diagnosis": "",
+      "medical": "A clinician may suggest an antihistamine or a nasal steroid spray. Persistent symptoms, facial pain or worsening asthma warrant review.",
+      "prevention": "",
+      "precautions": "Discuss medicines with a pharmacist if pregnant, treating a child or taking other medicines. Seek urgent help for sudden breathing difficulty or swelling of the throat.",
+      "traditional": "An Ayurvedic consultation may explore seasonal changes and daily routines alongside the clinical history. These observations do not identify a specific allergen.",
+      "herbal": "Identify and reduce exposure to personal triggers. Discuss any herbal or intranasal preparations before use, as fragrant products may irritate sensitive airways.",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NHS · Allergic rhinitis",
+          "https://www.nhs.uk/conditions/allergic-rhinitis/"
+        ],
+        [
+          "NHS · Sinusitis",
+          "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+        ]
+      ]
+    },
+    {
+      "type": "diseases",
+      "slug": "amlapitta-acid-reflux",
+      "status": "draft",
+      "title": "Amlapitta / Acid Reflux",
+      "category": "Skin & Digestion",
+      "author": "MedQora Health Library",
+      "summary": "Reflux occurs when stomach contents travel back towards the throat. Heartburn and a sour taste are common, particularly after meals.",
+      "body": "",
+      "cover": "/assets/blog-tea.webp",
+      "coverAlt": "Herbal tea on a table",
+      "tags": [],
+      "symptoms": "Heartburn, Sour taste, Bloating, Hoarseness",
+      "overview": "Reflux occurs when stomach contents travel back towards the throat. Heartburn and a sour taste are common, particularly after meals.",
+      "causes": "Reflux can be influenced by meal size, lying down after eating, pregnancy and some medicines. Individual food triggers vary.",
+      "diagnosis": "",
+      "medical": "A pharmacist can advise about antacids or alginates. Frequent symptoms may need evaluation and a prescribed acid-suppressing medicine.",
+      "prevention": "",
+      "precautions": "Seek assessment for difficulty swallowing, unexplained weight loss or frequent symptoms. Sudden severe chest pain needs emergency assessment.",
+      "traditional": "Amlapitta describes a traditional Ayurvedic pattern involving burning and sour sensations. A clinician assesses reflux and other possible causes separately.",
+      "herbal": "Keep a meal and symptom diary. Smaller meals and leaving time between dinner and bedtime can help. Ask about herbal products before combining them with medicines.",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NHS · Heartburn and acid reflux",
+          "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+        ]
+      ]
+    },
+    {
+      "type": "diseases",
+      "slug": "type-2-diabetes",
+      "status": "draft",
+      "title": "Type 2 Diabetes",
+      "category": "Chronic Conditions",
+      "author": "MedQora Health Library",
+      "summary": "Type 2 diabetes develops when insulin is less effective or the body produces too little. Blood tests can detect it even before symptoms appear.",
+      "body": "",
+      "cover": "/assets/blog-medicine.webp",
+      "coverAlt": "Medicine capsules and packaging on a table",
+      "tags": [],
+      "symptoms": "Thirst, Frequent urination, Fatigue, Blurred vision",
+      "overview": "Type 2 diabetes develops when insulin is less effective or the body produces too little. Blood tests can detect it even before symptoms appear.",
+      "causes": "Insulin resistance and changes in insulin production raise blood glucose. Family history, age and other factors affect individual risk.",
+      "diagnosis": "",
+      "medical": "Care may include dietary support, medicines and regular HbA1c, kidney, eye and foot checks. Treatment choices depend on individual needs and other conditions.",
+      "prevention": "",
+      "precautions": "Some glucose-lowering medicines can cause low blood sugar. Check supplements with your diabetes team and follow your personal sick-day plan when unwell.",
+      "traditional": "An Ayurvedic lifestyle discussion may consider eating routines, movement and sleep. Blood testing remains essential for diagnosis and monitoring.",
+      "herbal": "Build an eating and activity routine with your care team. Evidence for Ayurvedic products in diabetes is limited. Continue prescribed treatment and discuss any proposed supplement.",
+      "reviewedBy": "",
+      "reviewedOn": "",
+      "sources": [
+        [
+          "NHS · Type 2 diabetes",
+          "https://www.nhs.uk/conditions/type-2-diabetes/"
+        ],
+        [
+          "NCCIH · Ayurvedic medicine",
+          "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+        ]
+      ]
+    }
+  ]
+}
