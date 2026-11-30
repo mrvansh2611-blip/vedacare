@@ -12,6 +12,7 @@
     "admin": "node scripts/admin.mjs",
     "test": "node --test tests/*.test.mjs",
     "build": "node scripts/build.mjs",
+    "build:netlify": "node scripts/build-netlify.mjs",
     "backup": "node scripts/backup.mjs"
   },
   "dependencies": {

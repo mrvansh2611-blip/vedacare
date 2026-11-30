@@ -7,4 +7,6 @@ backups/
 .sites-checkout/
 dist/server/
 dist/.openai/
+netlify-dist/
+netlify/generated/
 *.tar.gz
