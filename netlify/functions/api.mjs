@@ -23,7 +23,8 @@ export default async function handler(request, context) {
     });
   } catch (error) {
     console.error('API request failed:', error);
-    return new Response(JSON.stringify({ error: 'The service is temporarily unavailable.' }), {
+    const detail = url.pathname === '/api/health' ? String(error?.message || error).slice(0, 240) : undefined;
+    return new Response(JSON.stringify({ error: 'The service is temporarily unavailable.', ...(detail ? { detail } : {}) }), {
       status: 503,
       headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
     });
