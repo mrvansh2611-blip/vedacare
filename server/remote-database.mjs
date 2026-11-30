@@ -1,6 +1,12 @@
 import { createClient } from '@tursodatabase/serverless/compat';
 import { readFileSync } from 'node:fs';
 
+const splitSqlStatements = sql => sql
+  .split('--> statement-breakpoint')
+  .flatMap(part => part.split(/;\s*(?=(?:CREATE|INSERT|ALTER|UPDATE|DELETE|DROP)\b)/i))
+  .map(statement => statement.trim())
+  .filter(Boolean);
+
 export async function openRemoteDatabase(migrationsOverride) {
   const url = process.env.TURSO_DATABASE_URL;
   const authToken = process.env.TURSO_AUTH_TOKEN;
@@ -11,8 +17,7 @@ export async function openRemoteDatabase(migrationsOverride) {
     await client.execute('CREATE TABLE IF NOT EXISTS schema_migrations (name TEXT PRIMARY KEY)');
     const migrations = migrationsOverride || JSON.parse(readFileSync(new URL('../drizzle/meta/_journal.json', import.meta.url), 'utf8')).entries.map(({ tag }) => ({
       tag,
-      commands: readFileSync(new URL(`../drizzle/${tag}.sql`, import.meta.url), 'utf8')
-        .split('--> statement-breakpoint').map(sql => sql.trim()).filter(Boolean)
+      commands: splitSqlStatements(readFileSync(new URL(`../drizzle/${tag}.sql`, import.meta.url), 'utf8'))
     }));
     for (const { tag, commands } of migrations) {
       const applied = await client.execute({ sql: 'SELECT name FROM schema_migrations WHERE name=?', args: [tag] });

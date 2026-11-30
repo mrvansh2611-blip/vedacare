@@ -17,10 +17,14 @@ await build({
   external: ['react', 'react-dom', 'react/jsx-runtime']
 });
 const entries = JSON.parse(readFileSync(join(root, 'drizzle/meta/_journal.json'), 'utf8')).entries;
+const splitSqlStatements = sql => sql
+  .split('--> statement-breakpoint')
+  .flatMap(part => part.split(/;\s*(?=(?:CREATE|INSERT|ALTER|UPDATE|DELETE|DROP)\b)/i))
+  .map(statement => statement.trim())
+  .filter(Boolean);
 const migrations = entries.map(({ tag }) => ({
   tag,
-  commands: readFileSync(join(root, `drizzle/${tag}.sql`), 'utf8')
-    .split('--> statement-breakpoint').map(sql => sql.trim()).filter(Boolean)
+  commands: splitSqlStatements(readFileSync(join(root, `drizzle/${tag}.sql`), 'utf8'))
 }));
 const generated = join(root, 'netlify/generated');
 mkdirSync(generated, { recursive: true });
