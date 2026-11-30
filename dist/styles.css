@@ -6,3 +6,88 @@
 @media(max-width:390px){.form-grid{grid-template-columns:1fr}.form-grid .span2{grid-column:auto}.hero-actions .btn{font-size:11px}.foot>div{margin:0}.section-head h2{font-size:26px}.card-foot .byline{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
+/* VedaCare visual refresh: warm, editorial, high-contrast wellness palette. */
+:root{--vc-ink:#203b32;--vc-forest:#285847;--vc-moss:#647d58;--vc-clay:#b96f4a;--vc-paper:#fbfaf6;--vc-wash:#f1f3ea;--vc-line:#dce2d6;--vc-muted:#58685d;--vc-shadow:0 12px 34px #243c2210}
+body{background:var(--vc-paper);color:var(--vc-ink);font-size:16px;line-height:1.65}
+h1,h2,h3,.brand{font-family:"Lora",Georgia,serif}
+h1,h2,h3{color:var(--vc-ink)}
+.shell{width:min(1240px,88%)}
+#header{background:#fbfaf6ed;border-bottom-color:#e5e5db}
+.nav{min-height:80px}
+.brand{font-size:30px;letter-spacing:-1.2px;color:var(--vc-forest)}
+.brand>img{width:38px;height:38px}
+nav{gap:clamp(16px,2.15vw,34px);font-size:14px}
+nav a[aria-current]{color:var(--vc-forest)}
+nav a[aria-current]:after{background:var(--vc-clay);width:24px;height:3px}
+.btn{border-radius:999px;border-color:#bdcbbd;color:var(--vc-forest);padding-inline:20px;min-height:46px}
+.btn.primary,.searchbox button{background:var(--vc-forest);border-color:var(--vc-forest);color:white}
+.btn.primary:hover,.searchbox button:hover{background:#1d4336;border-color:#1d4336}
+.btn.glass{border-color:#6f8975;background:#ffffff9c}
+.text-btn,.read,.section-link{color:#315e49}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bd704b;outline-offset:3px}
+.hero{min-height:480px;background:#f0f1e7}
+.hero-art{inset:0 0 0 39%;background-position:center 46%;}
+.hero:before{background:linear-gradient(90deg,#f0f1e7 0%,#f0f1e7 31%,rgba(240,241,231,.95) 41%,rgba(240,241,231,.55) 54%,rgba(240,241,231,.05) 72%,transparent 84%)}
+.hero-copy{width:61%;max-width:700px;padding:clamp(58px,6vw,92px) 0 clamp(52px,5vw,78px)}
+.eyebrow{color:#526e56;letter-spacing:2px}
+.eyebrow>span{background:var(--vc-clay)}
+.hero h1{font-size:clamp(46px,4.15vw,68px);line-height:1.08;letter-spacing:-2.5px;color:#203b32;margin:20px 0 25px}
+.hero em{color:#557350;font-style:italic}
+.searchbox{border-radius:999px;min-height:56px;padding:6px 7px 6px 19px;border-color:#cbd4c5;box-shadow:0 8px 24px #263c2010}
+.searchbox input{font-size:15px}
+.searchbox button{border-radius:999px;min-height:42px;padding-inline:22px}
+.hero-actions{gap:12px;margin-top:20px}
+.hero-actions .btn{min-height:47px}
+.trustband{background:#e9eee3;border-color:#dce3d5}
+.trust{padding:19px 0}
+.trust a{color:#354f3d;font-size:14px;min-height:34px}
+.trust a>span{color:#557750}
+.section{padding-block:clamp(44px,4.3vw,70px)}
+.section-head{margin-bottom:27px}
+.section-head h2,.prose h2,.clinical h2,.panel>h2{font-size:clamp(30px,2.7vw,42px);letter-spacing:-1.2px}
+.article-grid{gap:22px}
+.blog-card,.condition,.doctor-card,.panel{border-color:#e1e5db;border-radius:20px;box-shadow:var(--vc-shadow)}
+.blog-card{transition:box-shadow .2s,transform .2s,border-color .2s}
+.blog-card:hover{box-shadow:0 18px 40px #243c2217;transform:translateY(-3px);border-color:#cdd8c8}
+.cover{background:#e8ede3}
+.cover img{aspect-ratio:1.95/1}
+.card-body{padding:22px 23px 19px}
+.blog-card h3,.condition h3,.doctor-card h3{font-size:clamp(23px,1.8vw,29px);letter-spacing:-.6px}
+.excerpt{color:#536259;font-size:14px;line-height:1.7}
+.badge,.sym-tags span{padding:6px 11px}
+.sage{background:#e6eee1;color:#315d3b}.sky{background:#e7eff1;color:#315866}.gold{background:#f3eadb;color:#715530}.rose{background:#f5e8e2;color:#824b38}
+.tint{background:#f0f3eb;border-color:#e1e6db}
+.pills{gap:9px;margin:18px 0 26px}
+.pills button{min-height:42px;border-color:#d1dbce;padding:9px 16px;color:#3d5845}
+.pills button[aria-pressed=true]{background:var(--vc-forest);border-color:var(--vc-forest)}
+.condition,.doctor-card{padding:25px}
+.tile-icon{background:#e8eee2;color:#42694a;border-radius:14px}
+.sym-tags span{background:#f0f2eb;color:#42594a}
+.micro-links{color:#45664d}
+.doctor-card>p,.consult-side>p{color:#4d6054}
+.foot{border-color:#e1e4dc;min-height:104px}
+.inner{padding-block:31px 72px}
+.page-title h1,.article-title h1,.login-form h1{letter-spacing:-1.6px}
+.page-title p,.article-title>p{color:var(--vc-muted);font-size:17px;max-width:72ch}
+.crumb{margin-bottom:32px;color:#5d6b60}
+.demo-note,.form-note{background:#edf2e8;color:#3f5947;border:1px solid #dfe8d8;border-radius:12px;padding:14px 17px}
+.article-banner{border-radius:20px;aspect-ratio:2.25;object-position:center}
+.prose p,.clinical p,.bio p{color:#43564b;line-height:1.82}
+.consult-side{background:#edf3eb;border-color:#dce6d8}
+.consult-side h3{font-size:27px}
+.clinical-layout{gap:24px}
+.toc{border-radius:16px;box-shadow:var(--vc-shadow)}
+.clinical{border-radius:17px}
+.login-panel{border-radius:22px;box-shadow:var(--vc-shadow);border-color:#e1e5dc}
+.login-form{gap:17px}
+label{color:#344e3c}
+input:not([type=search]),select,textarea{border-radius:10px;border-color:#cbd6c9;min-height:46px}
+input:not([type=search]):focus,select:focus,textarea:focus{border-color:#628166;box-shadow:0 0 0 3px #62816624}
+dialog{border-radius:22px}
+#notice{background:#244b38;border-radius:999px}
+.empty{background:#f3f5ef;border-color:#cad7c8;color:#506453;border-radius:17px}
+@media(max-width:1100px){.shell{width:92%}.hero-copy{width:62%}.hero-art{left:35%}}
+@media(max-width:850px){.hero{min-height:0}.hero-copy{width:66%}.hero h1{font-size:42px}.trust a{font-size:12px}}
+@media(max-width:620px){.shell{width:calc(100% - 36px)}.hero-art{inset:0 0 auto 22%;height:255px}.hero-copy{width:100%;padding:38px 0 30px}.hero h1{font-size:clamp(35px,8.4vw,46px);letter-spacing:-1.5px}.searchbox{border-radius:14px}.searchbox button{border-radius:10px}.section{padding-block:32px 42px}.cover img{aspect-ratio:2/1}.crumb{margin-bottom:22px}.page-title p,.article-title>p{font-size:15px}.article-banner{border-radius:15px}.condition,.doctor-card{padding:20px}}
+@media(prefers-reduced-motion:reduce){.blog-card:hover{transform:none}}
+

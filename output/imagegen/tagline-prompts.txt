@@ -1,0 +1,7 @@
+Generated with the built-in image_gen tool; transparent_background: true.
+
+Anatomy: public/assets/tagline-anatomy.png
+Create a transparent PNG website decorative illustration for a minimal healthcare journal. A single elegant stylized human anatomy bust, head to waist, facing slightly right, translucent frosted blue glass body with delicate teal lungs and a small muted blue heart visible within, simplified educational symbolism not a clinical diagram. Premium soft 3D render, restrained dusty blue and sage green palette, gentle studio highlights, no neon. Compact centered composition, entire bust visible, generous transparent margins, no base, no background, no text, no labels, no watermark. It will be displayed at 120px tall beside a bold tagline on a very pale background.
+
+Wellbeing: public/assets/tagline-wellbeing.png
+Create a transparent PNG website decorative illustration for a minimal healthcare journal. A compact elegant still life symbolizing healthy living: a sage green apple with a leaf, a small frosted dusty blue water bottle, and a softly folded pale teal yoga mat, arranged as one balanced cluster. Premium soft 3D render with smooth frosted materials and gentle studio highlights, restrained dusty blue and sage green palette matching a glass anatomy illustration. Entire objects visible, generous transparent margins, no floor or background, no text, no labels, no branding, no watermark. It will be displayed at 120px tall beside a bold tagline on a very pale background.
